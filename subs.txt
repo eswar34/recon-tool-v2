@@ -1,0 +1,6 @@
+www
+admin
+api
+test
+dev
+login

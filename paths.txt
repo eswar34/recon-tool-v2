@@ -1,0 +1,10 @@
+admin
+login
+dashboard
+test
+backup
+old
+dev
+config
+uploads
+
